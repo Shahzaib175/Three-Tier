@@ -1,0 +1,20 @@
+nohup: ignoring input
+
+> 3tier-backend@1.0.0 start
+> node server.js
+
+ℹ️  DynamoDB not configured — using in-memory storage
+
+─────────────────────────────────────────
+  3-Tier App — Backend Server
+─────────────────────────────────────────
+  Status  : Running
+  Port    : 5000
+  CORS    : http://localhost:3000
+
+  Endpoints:
+    GET  http://localhost:5000/health
+    POST http://localhost:5000/api/data
+    GET  http://localhost:5000/api/data
+─────────────────────────────────────────
+
